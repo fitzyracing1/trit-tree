@@ -1,0 +1,282 @@
+{
+ "small": [
+  {
+   "task": "mnist",
+   "kind": "tree",
+   "blocks": 1,
+   "trits": 1,
+   "stored_bits": 8,
+   "weights": 234752,
+   "bits_per_weight": 3.4078516902944385e-05,
+   "search_acc": 0.136,
+   "test_acc": 0.1402,
+   "evals": 32,
+   "secs": 2.9
+  },
+  {
+   "task": "mnist",
+   "kind": "tree",
+   "blocks": 3,
+   "trits": 4,
+   "stored_bits": 8,
+   "weights": 234752,
+   "bits_per_weight": 3.4078516902944385e-05,
+   "search_acc": 0.135,
+   "test_acc": 0.1381,
+   "evals": 38,
+   "secs": 2.3
+  },
+  {
+   "task": "mnist",
+   "kind": "tree",
+   "blocks": 6,
+   "trits": 9,
+   "stored_bits": 16,
+   "weights": 234752,
+   "bits_per_weight": 6.815703380588877e-05,
+   "search_acc": 0.205,
+   "test_acc": 0.1959,
+   "evals": 66,
+   "secs": 3.9
+  },
+  {
+   "task": "mnist",
+   "kind": "tree",
+   "blocks": 26,
+   "trits": 39,
+   "stored_bits": 64,
+   "weights": 234752,
+   "bits_per_weight": 0.0002726281352235551,
+   "search_acc": 0.199,
+   "test_acc": 0.177,
+   "evals": 190,
+   "secs": 12.0
+  },
+  {
+   "task": "mnist",
+   "kind": "tree",
+   "blocks": 77,
+   "trits": 116,
+   "stored_bits": 192,
+   "weights": 234752,
+   "bits_per_weight": 0.0008178844056706652,
+   "search_acc": 0.248,
+   "test_acc": 0.2269,
+   "evals": 743,
+   "secs": 38.5
+  },
+  {
+   "task": "mnist",
+   "kind": "flat-one-seed",
+   "stored_bits": 8,
+   "weights": 234752,
+   "bits_per_weight": 3.4078516902944385e-05,
+   "search_acc": 0.17,
+   "test_acc": 0.1672,
+   "evals": 256,
+   "secs": 8.2
+  },
+  {
+   "task": "mnist",
+   "kind": "flat-one-seed",
+   "stored_bits": 12,
+   "weights": 234752,
+   "bits_per_weight": 5.1117775354416575e-05,
+   "search_acc": 0.203,
+   "test_acc": 0.1954,
+   "evals": 4096,
+   "secs": 107.3
+  },
+  {
+   "task": "mnist",
+   "kind": "flat-one-seed",
+   "stored_bits": 16,
+   "weights": 234752,
+   "bits_per_weight": 6.815703380588877e-05,
+   "search_acc": 0.236,
+   "test_acc": 0.2321,
+   "evals": 65536,
+   "secs": 1245.9
+  },
+  {
+   "task": "01",
+   "kind": "tree",
+   "blocks": 1,
+   "trits": 1,
+   "stored_bits": 8,
+   "weights": 201216,
+   "bits_per_weight": 3.9758269720101784e-05,
+   "search_acc": 0.547,
+   "test_acc": 0.5598108747044918,
+   "evals": 32,
+   "secs": 0.7
+  },
+  {
+   "task": "01",
+   "kind": "tree",
+   "blocks": 3,
+   "trits": 4,
+   "stored_bits": 8,
+   "weights": 201216,
+   "bits_per_weight": 3.9758269720101784e-05,
+   "search_acc": 0.815,
+   "test_acc": 0.7877068557919622,
+   "evals": 46,
+   "secs": 1.0
+  },
+  {
+   "task": "01",
+   "kind": "tree",
+   "blocks": 6,
+   "trits": 9,
+   "stored_bits": 16,
+   "weights": 201216,
+   "bits_per_weight": 7.951653944020357e-05,
+   "search_acc": 0.846,
+   "test_acc": 0.8529550827423168,
+   "evals": 87,
+   "secs": 2.2
+  },
+  {
+   "task": "01",
+   "kind": "tree",
+   "blocks": 25,
+   "trits": 38,
+   "stored_bits": 64,
+   "weights": 201216,
+   "bits_per_weight": 0.0003180661577608143,
+   "search_acc": 0.992,
+   "test_acc": 0.9933806146572104,
+   "evals": 262,
+   "secs": 5.8
+  },
+  {
+   "task": "01",
+   "kind": "tree",
+   "blocks": 66,
+   "trits": 100,
+   "stored_bits": 160,
+   "weights": 201216,
+   "bits_per_weight": 0.0007951653944020356,
+   "search_acc": 0.996,
+   "test_acc": 0.9900709219858156,
+   "evals": 637,
+   "secs": 17.0
+  },
+  {
+   "task": "01",
+   "kind": "flat-one-seed",
+   "stored_bits": 8,
+   "weights": 201216,
+   "bits_per_weight": 3.9758269720101784e-05,
+   "search_acc": 0.895,
+   "test_acc": 0.8874704491725768,
+   "evals": 256,
+   "secs": 0.6
+  },
+  {
+   "task": "01",
+   "kind": "flat-one-seed",
+   "stored_bits": 12,
+   "weights": 201216,
+   "bits_per_weight": 5.963740458015267e-05,
+   "search_acc": 0.966,
+   "test_acc": 0.975886524822695,
+   "evals": 4096,
+   "secs": 10.5
+  },
+  {
+   "task": "01",
+   "kind": "flat-one-seed",
+   "stored_bits": 16,
+   "weights": 201216,
+   "bits_per_weight": 7.951653944020357e-05,
+   "search_acc": 0.976,
+   "test_acc": 0.9843971631205674,
+   "evals": 65536,
+   "secs": 196.9
+  }
+ ],
+ "big": {
+  "mnist": {
+   "task": "mnist",
+   "sizes": [
+    784,
+    31228,
+    31228,
+    10
+   ],
+   "weights": 999983016,
+   "blocks": 6,
+   "trits": 9,
+   "stored_bits_packed": 16,
+   "info_bits": 14.264662506490405,
+   "bits_per_weight": 1.600027174861538e-08,
+   "bits_per_weight_info": 1.4264904781633216e-08,
+   "bytes_per_weight": 2.0000339685769225e-09,
+   "trits_found": [
+    [
+     -1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     1,
+     0,
+     -1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "search_acc": 0.171875,
+   "search_images": 256,
+   "test_acc": 0.132,
+   "test_images": 1000,
+   "evals": 24,
+   "secs": 341.9
+  },
+  "01": {
+   "task": "01",
+   "sizes": [
+    784,
+    31232,
+    31232,
+    2
+   ],
+   "weights": 999986176,
+   "blocks": 6,
+   "trits": 9,
+   "stored_bits_packed": 16,
+   "info_bits": 14.264662506490405,
+   "bits_per_weight": 1.600022118705769e-08,
+   "bits_per_weight_info": 1.4264859703910952e-08,
+   "bytes_per_weight": 2.000027648382211e-09,
+   "trits_found": [
+    [
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     -1,
+     0,
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "search_acc": 0.91015625,
+   "search_images": 256,
+   "test_acc": 0.863,
+   "test_images": 1000,
+   "evals": 26,
+   "secs": 301.2
+  }
+ }
+}
