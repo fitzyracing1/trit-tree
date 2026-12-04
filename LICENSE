@@ -19,3 +19,8 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+This repository is derived from fitzyracing1/subbit
+(https://github.com/fitzyracing1/subbit), also MIT-licensed,
+Copyright (c) 2026 fitzyracing1. The original flat seed+scale codec and
+benchmarks are kept here; the ternary-tree codec is new.
