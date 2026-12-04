@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "subbit"
+version = "0.1.0"
+description = "Neural-network weights stored as PRNG seeds, well under 1 bit per weight"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.22"]
+
+[project.optional-dependencies]
+bench = ["matplotlib", "scikit-learn"]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["subbit"]
